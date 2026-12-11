@@ -1,6 +1,6 @@
 # SouthAPI PHP merchant SDK
 
-Standalone PHP 8.2+ client for the approved Astra Merchant API v1 contract.
+Standalone PHP 8.2+ client for the SouthAPI merchant API v1.
 All requests use `/api/v1`. This release changes method arguments, payloads,
 authentication and response shapes; existing integrations must migrate together
 with the API. Old API routes and legacy webhook formats are not supported.
